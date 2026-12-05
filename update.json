@@ -1,2 +1,1 @@
-[{"version": "2.4", "serial": 91, "package": "NovaClient-2.4-win64.zip", "sha256": "74fd4539f5b72ebd7af4f4f988f64b08eaad06626041899efaef75aff75bbff6", "signature": "bc8f250d2fae937eac121286b581f893d29223282c8c81e8cf9c91427819642b0b33e910eaf95549839f161e907e5579a9067c52f42bd45fd147f35b7de91b4c", "client": true, "server": true, "download": [], "remove": []}]
-
+[{"version": "2.4.1", "serial": 92, "package": "NovaClient-2.4.1-win64.zip", "sha256": "e4ead6c961a8c97634a48be9b76df551a3d7d49855861683a2220425e41f2c57", "signature": "1afc63e390c0170295e05a62901c5c11c1b787eebef28f1e96093a52307d94101c6d1b34be8ce1e231b724e4775bbc7319ba2f3cd1c58975d0543ec6c3b8d064", "client": true, "server": true, "download": [], "remove": []}]
