@@ -1,10 +1,10 @@
 [
   {
-    "version": "2.4.1",
-    "serial": 92,
-    "package": "NovaClient-2.4.1-linux-x86_64.zip",
-    "sha256": "f4a0cf2ea5da56d0f554f107352ad3d6439902dc4ad8cac7bf5d67fa88025a0b",
-    "signature": "807be90a48456f1613ba70c105286bfa32104e76ba20c516f799eac1e5ae810d6cd1ee465e1b5621b5bfa06f84a73e181926a96a4676c1f3587c26415fe156cc",
+    "version": "2.4.2",
+    "serial": 94,
+    "package": "NovaClient-2.4.2-linux-x86_64.zip",
+    "sha256": "608d73aba979901fd1ff33c3f8de7eaaed91235cff39e22841d04e5fbcb94fb4",
+    "signature": "6be773c92341ddf3e5b75cc4156c60b22583a8b2c949f30636f857fea87657746400629164c1ca7a59e06e7f520275a892a64397d7c4df3a948fa49e6a218dc1",
     "client": true,
     "server": false,
     "download": [],
